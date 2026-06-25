@@ -1,8 +1,3 @@
-Here’s your **formatted and polished README.md** file — perfectly structured for GitHub with clean markdown, icons, and professional styling 👇
-
----
-
-````markdown
 # 🏦 Bank ATM Simulator
 
 A **Java-based Bank ATM Simulator** that replicates real-world ATM functionalities.  
@@ -47,10 +42,10 @@ Before proceeding, ensure the following are installed:
 ## 📦 How to Download the Project
 
 ### Option 1: Clone via Git
-
-```bash
+bash
+```
 git clone https://github.com/your-username/Bank-ATM-Simulator.git
-````
+```
 
 ### Option 2: Download ZIP
 
